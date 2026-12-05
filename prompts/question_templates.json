@@ -1,0 +1,39 @@
+{
+    "templates": [
+        {
+            "type": "count_shape",
+            "capability": "object_counting",
+            "question": "How many {value}s are present in the image?"
+        },
+        {
+            "type": "count_color",
+            "capability": "object_counting",
+            "question": "How many {value} objects are present in the image?"
+        },
+        {
+            "type": "largest_shape",
+            "capability": "shape_recognition",
+            "question": "What shape is the largest object?"
+        },
+        {
+            "type": "largest_color",
+            "capability": "color_recognition",
+            "question": "What color is the largest object?"
+        },
+        {
+            "type": "topmost_color",
+            "capability": "attribute_binding",
+            "question": "What color is the topmost object?"
+        },
+        {
+            "type": "top_left_shape",
+            "capability": "attribute_binding",
+            "question": "What shape is the object closest to the top-left corner?"
+        },
+        {
+            "type": "leftmost_above_rightmost",
+            "capability": "spatial_reasoning",
+            "question": "Is the leftmost object above the rightmost object?"
+        }
+    ]
+}

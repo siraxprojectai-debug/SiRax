@@ -1,0 +1,169 @@
+{
+    "image_id": "image_004",
+    "image_file": "images/generated/image_004.png",
+    "width": 600,
+    "height": 600,
+    "random_seed": 1004,
+    "objects": [
+        {
+            "object_id": 1,
+            "shape": "triangle",
+            "color": "pink",
+            "x": 74,
+            "y": 519,
+            "size": 58
+        },
+        {
+            "object_id": 2,
+            "shape": "triangle",
+            "color": "blue",
+            "x": 374,
+            "y": 362,
+            "size": 62
+        },
+        {
+            "object_id": 3,
+            "shape": "circle",
+            "color": "green",
+            "x": 445,
+            "y": 486,
+            "size": 69
+        },
+        {
+            "object_id": 4,
+            "shape": "triangle",
+            "color": "blue",
+            "x": 51,
+            "y": 378,
+            "size": 65
+        },
+        {
+            "object_id": 5,
+            "shape": "circle",
+            "color": "pink",
+            "x": 336,
+            "y": 209,
+            "size": 72
+        },
+        {
+            "object_id": 6,
+            "shape": "circle",
+            "color": "red",
+            "x": 388,
+            "y": 23,
+            "size": 52
+        },
+        {
+            "object_id": 7,
+            "shape": "triangle",
+            "color": "green",
+            "x": 177,
+            "y": 115,
+            "size": 49
+        },
+        {
+            "object_id": 8,
+            "shape": "circle",
+            "color": "yellow",
+            "x": 175,
+            "y": 35,
+            "size": 58
+        },
+        {
+            "object_id": 9,
+            "shape": "square",
+            "color": "pink",
+            "x": 510,
+            "y": 71,
+            "size": 48
+        },
+        {
+            "object_id": 10,
+            "shape": "triangle",
+            "color": "yellow",
+            "x": 273,
+            "y": 36,
+            "size": 45
+        },
+        {
+            "object_id": 11,
+            "shape": "circle",
+            "color": "blue",
+            "x": 505,
+            "y": 247,
+            "size": 54
+        },
+        {
+            "object_id": 12,
+            "shape": "square",
+            "color": "yellow",
+            "x": 269,
+            "y": 434,
+            "size": 66
+        },
+        {
+            "object_id": 13,
+            "shape": "circle",
+            "color": "yellow",
+            "x": 397,
+            "y": 100,
+            "size": 50
+        },
+        {
+            "object_id": 14,
+            "shape": "circle",
+            "color": "yellow",
+            "x": 240,
+            "y": 308,
+            "size": 70
+        },
+        {
+            "object_id": 15,
+            "shape": "square",
+            "color": "pink",
+            "x": 464,
+            "y": 387,
+            "size": 49
+        },
+        {
+            "object_id": 16,
+            "shape": "square",
+            "color": "red",
+            "x": 124,
+            "y": 243,
+            "size": 46
+        },
+        {
+            "object_id": 17,
+            "shape": "triangle",
+            "color": "green",
+            "x": 228,
+            "y": 222,
+            "size": 46
+        },
+        {
+            "object_id": 18,
+            "shape": "triangle",
+            "color": "pink",
+            "x": 34,
+            "y": 197,
+            "size": 55
+        },
+        {
+            "object_id": 19,
+            "shape": "circle",
+            "color": "red",
+            "x": 159,
+            "y": 424,
+            "size": 56
+        },
+        {
+            "object_id": 20,
+            "shape": "circle",
+            "color": "red",
+            "x": 470,
+            "y": 144,
+            "size": 63
+        }
+    ]
+}

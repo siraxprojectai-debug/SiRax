@@ -1,0 +1,25 @@
+{
+    "model": "moondream",
+    "total_evaluated": 1,
+    "correct": 0,
+    "incorrect": 1,
+    "errors": 0,
+    "missing_ground_truth": 0,
+    "overall_accuracy_percent": 0.0,
+    "capability_results": {
+        "object_counting": {
+            "total": 1,
+            "correct": 0,
+            "accuracy_percent": 0.0
+        }
+    },
+    "details": [
+        {
+            "question_id": "image_001_q001",
+            "capability": "object_counting",
+            "expected": 7,
+            "predicted": "There are 14 circles in the image.",
+            "correct": false
+        }
+    ]
+}

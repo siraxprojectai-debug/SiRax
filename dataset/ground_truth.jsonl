@@ -1,0 +1,130 @@
+{"question_id": "image_001_q001", "image_id": "image_001", "question": "How many circles are present in the image?", "capability": "object_counting", "ground_truth": 7, "status": "valid"}
+{"question_id": "image_001_q002", "image_id": "image_001", "question": "How many squares are present in the image?", "capability": "object_counting", "ground_truth": 4, "status": "valid"}
+{"question_id": "image_001_q003", "image_id": "image_001", "question": "How many triangles are present in the image?", "capability": "object_counting", "ground_truth": 9, "status": "valid"}
+{"question_id": "image_001_q004", "image_id": "image_001", "question": "How many red objects are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_001_q005", "image_id": "image_001", "question": "How many blue objects are present in the image?", "capability": "object_counting", "ground_truth": 4, "status": "valid"}
+{"question_id": "image_001_q006", "image_id": "image_001", "question": "How many green objects are present in the image?", "capability": "object_counting", "ground_truth": 2, "status": "valid"}
+{"question_id": "image_001_q007", "image_id": "image_001", "question": "How many yellow objects are present in the image?", "capability": "object_counting", "ground_truth": 7, "status": "valid"}
+{"question_id": "image_001_q008", "image_id": "image_001", "question": "How many pink objects are present in the image?", "capability": "object_counting", "ground_truth": 1, "status": "valid"}
+{"question_id": "image_001_q009", "image_id": "image_001", "question": "What shape is the largest object?", "capability": "shape_recognition", "ground_truth": null, "status": "ambiguous"}
+{"question_id": "image_001_q010", "image_id": "image_001", "question": "What color is the largest object?", "capability": "color_recognition", "ground_truth": null, "status": "ambiguous"}
+{"question_id": "image_001_q011", "image_id": "image_001", "question": "What color is the topmost object?", "capability": "attribute_binding", "ground_truth": "red", "status": "valid"}
+{"question_id": "image_001_q012", "image_id": "image_001", "question": "What shape is the object closest to the top-left corner?", "capability": "attribute_binding", "ground_truth": "triangle", "status": "valid"}
+{"question_id": "image_001_q013", "image_id": "image_001", "question": "Is the leftmost object above the rightmost object?", "capability": "spatial_reasoning", "ground_truth": false, "status": "valid"}
+{"question_id": "image_002_q001", "image_id": "image_002", "question": "How many circles are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_002_q002", "image_id": "image_002", "question": "How many squares are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_002_q003", "image_id": "image_002", "question": "How many triangles are present in the image?", "capability": "object_counting", "ground_truth": 8, "status": "valid"}
+{"question_id": "image_002_q004", "image_id": "image_002", "question": "How many red objects are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_002_q005", "image_id": "image_002", "question": "How many blue objects are present in the image?", "capability": "object_counting", "ground_truth": 4, "status": "valid"}
+{"question_id": "image_002_q006", "image_id": "image_002", "question": "How many green objects are present in the image?", "capability": "object_counting", "ground_truth": 2, "status": "valid"}
+{"question_id": "image_002_q007", "image_id": "image_002", "question": "How many yellow objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_002_q008", "image_id": "image_002", "question": "How many pink objects are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_002_q009", "image_id": "image_002", "question": "What shape is the largest object?", "capability": "shape_recognition", "ground_truth": "circle", "status": "valid"}
+{"question_id": "image_002_q010", "image_id": "image_002", "question": "What color is the largest object?", "capability": "color_recognition", "ground_truth": "red", "status": "valid"}
+{"question_id": "image_002_q011", "image_id": "image_002", "question": "What color is the topmost object?", "capability": "attribute_binding", "ground_truth": "red", "status": "valid"}
+{"question_id": "image_002_q012", "image_id": "image_002", "question": "What shape is the object closest to the top-left corner?", "capability": "attribute_binding", "ground_truth": "circle", "status": "valid"}
+{"question_id": "image_002_q013", "image_id": "image_002", "question": "Is the leftmost object above the rightmost object?", "capability": "spatial_reasoning", "ground_truth": true, "status": "valid"}
+{"question_id": "image_003_q001", "image_id": "image_003", "question": "How many circles are present in the image?", "capability": "object_counting", "ground_truth": 8, "status": "valid"}
+{"question_id": "image_003_q002", "image_id": "image_003", "question": "How many squares are present in the image?", "capability": "object_counting", "ground_truth": 4, "status": "valid"}
+{"question_id": "image_003_q003", "image_id": "image_003", "question": "How many triangles are present in the image?", "capability": "object_counting", "ground_truth": 8, "status": "valid"}
+{"question_id": "image_003_q004", "image_id": "image_003", "question": "How many red objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_003_q005", "image_id": "image_003", "question": "How many blue objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_003_q006", "image_id": "image_003", "question": "How many green objects are present in the image?", "capability": "object_counting", "ground_truth": 8, "status": "valid"}
+{"question_id": "image_003_q007", "image_id": "image_003", "question": "How many yellow objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_003_q008", "image_id": "image_003", "question": "How many pink objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_003_q009", "image_id": "image_003", "question": "What shape is the largest object?", "capability": "shape_recognition", "ground_truth": "circle", "status": "valid"}
+{"question_id": "image_003_q010", "image_id": "image_003", "question": "What color is the largest object?", "capability": "color_recognition", "ground_truth": "blue", "status": "valid"}
+{"question_id": "image_003_q011", "image_id": "image_003", "question": "What color is the topmost object?", "capability": "attribute_binding", "ground_truth": "green", "status": "valid"}
+{"question_id": "image_003_q012", "image_id": "image_003", "question": "What shape is the object closest to the top-left corner?", "capability": "attribute_binding", "ground_truth": "square", "status": "valid"}
+{"question_id": "image_003_q013", "image_id": "image_003", "question": "Is the leftmost object above the rightmost object?", "capability": "spatial_reasoning", "ground_truth": null, "status": "ambiguous"}
+{"question_id": "image_004_q001", "image_id": "image_004", "question": "How many circles are present in the image?", "capability": "object_counting", "ground_truth": 9, "status": "valid"}
+{"question_id": "image_004_q002", "image_id": "image_004", "question": "How many squares are present in the image?", "capability": "object_counting", "ground_truth": 4, "status": "valid"}
+{"question_id": "image_004_q003", "image_id": "image_004", "question": "How many triangles are present in the image?", "capability": "object_counting", "ground_truth": 7, "status": "valid"}
+{"question_id": "image_004_q004", "image_id": "image_004", "question": "How many red objects are present in the image?", "capability": "object_counting", "ground_truth": 4, "status": "valid"}
+{"question_id": "image_004_q005", "image_id": "image_004", "question": "How many blue objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_004_q006", "image_id": "image_004", "question": "How many green objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_004_q007", "image_id": "image_004", "question": "How many yellow objects are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_004_q008", "image_id": "image_004", "question": "How many pink objects are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_004_q009", "image_id": "image_004", "question": "What shape is the largest object?", "capability": "shape_recognition", "ground_truth": "circle", "status": "valid"}
+{"question_id": "image_004_q010", "image_id": "image_004", "question": "What color is the largest object?", "capability": "color_recognition", "ground_truth": "pink", "status": "valid"}
+{"question_id": "image_004_q011", "image_id": "image_004", "question": "What color is the topmost object?", "capability": "attribute_binding", "ground_truth": "red", "status": "valid"}
+{"question_id": "image_004_q012", "image_id": "image_004", "question": "What shape is the object closest to the top-left corner?", "capability": "attribute_binding", "ground_truth": "circle", "status": "valid"}
+{"question_id": "image_004_q013", "image_id": "image_004", "question": "Is the leftmost object above the rightmost object?", "capability": "spatial_reasoning", "ground_truth": false, "status": "valid"}
+{"question_id": "image_005_q001", "image_id": "image_005", "question": "How many circles are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_005_q002", "image_id": "image_005", "question": "How many squares are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_005_q003", "image_id": "image_005", "question": "How many triangles are present in the image?", "capability": "object_counting", "ground_truth": 9, "status": "valid"}
+{"question_id": "image_005_q004", "image_id": "image_005", "question": "How many red objects are present in the image?", "capability": "object_counting", "ground_truth": 9, "status": "valid"}
+{"question_id": "image_005_q005", "image_id": "image_005", "question": "How many blue objects are present in the image?", "capability": "object_counting", "ground_truth": 0, "status": "valid"}
+{"question_id": "image_005_q006", "image_id": "image_005", "question": "How many green objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_005_q007", "image_id": "image_005", "question": "How many yellow objects are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_005_q008", "image_id": "image_005", "question": "How many pink objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_005_q009", "image_id": "image_005", "question": "What shape is the largest object?", "capability": "shape_recognition", "ground_truth": "circle", "status": "valid"}
+{"question_id": "image_005_q010", "image_id": "image_005", "question": "What color is the largest object?", "capability": "color_recognition", "ground_truth": "yellow", "status": "valid"}
+{"question_id": "image_005_q011", "image_id": "image_005", "question": "What color is the topmost object?", "capability": "attribute_binding", "ground_truth": "yellow", "status": "valid"}
+{"question_id": "image_005_q012", "image_id": "image_005", "question": "What shape is the object closest to the top-left corner?", "capability": "attribute_binding", "ground_truth": "triangle", "status": "valid"}
+{"question_id": "image_005_q013", "image_id": "image_005", "question": "Is the leftmost object above the rightmost object?", "capability": "spatial_reasoning", "ground_truth": true, "status": "valid"}
+{"question_id": "image_006_q001", "image_id": "image_006", "question": "How many circles are present in the image?", "capability": "object_counting", "ground_truth": 8, "status": "valid"}
+{"question_id": "image_006_q002", "image_id": "image_006", "question": "How many squares are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_006_q003", "image_id": "image_006", "question": "How many triangles are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_006_q004", "image_id": "image_006", "question": "How many red objects are present in the image?", "capability": "object_counting", "ground_truth": 2, "status": "valid"}
+{"question_id": "image_006_q005", "image_id": "image_006", "question": "How many blue objects are present in the image?", "capability": "object_counting", "ground_truth": 1, "status": "valid"}
+{"question_id": "image_006_q006", "image_id": "image_006", "question": "How many green objects are present in the image?", "capability": "object_counting", "ground_truth": 7, "status": "valid"}
+{"question_id": "image_006_q007", "image_id": "image_006", "question": "How many yellow objects are present in the image?", "capability": "object_counting", "ground_truth": 8, "status": "valid"}
+{"question_id": "image_006_q008", "image_id": "image_006", "question": "How many pink objects are present in the image?", "capability": "object_counting", "ground_truth": 2, "status": "valid"}
+{"question_id": "image_006_q009", "image_id": "image_006", "question": "What shape is the largest object?", "capability": "shape_recognition", "ground_truth": "circle", "status": "valid"}
+{"question_id": "image_006_q010", "image_id": "image_006", "question": "What color is the largest object?", "capability": "color_recognition", "ground_truth": "pink", "status": "valid"}
+{"question_id": "image_006_q011", "image_id": "image_006", "question": "What color is the topmost object?", "capability": "attribute_binding", "ground_truth": "pink", "status": "valid"}
+{"question_id": "image_006_q012", "image_id": "image_006", "question": "What shape is the object closest to the top-left corner?", "capability": "attribute_binding", "ground_truth": "square", "status": "valid"}
+{"question_id": "image_006_q013", "image_id": "image_006", "question": "Is the leftmost object above the rightmost object?", "capability": "spatial_reasoning", "ground_truth": false, "status": "valid"}
+{"question_id": "image_007_q001", "image_id": "image_007", "question": "How many circles are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_007_q002", "image_id": "image_007", "question": "How many squares are present in the image?", "capability": "object_counting", "ground_truth": 7, "status": "valid"}
+{"question_id": "image_007_q003", "image_id": "image_007", "question": "How many triangles are present in the image?", "capability": "object_counting", "ground_truth": 8, "status": "valid"}
+{"question_id": "image_007_q004", "image_id": "image_007", "question": "How many red objects are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_007_q005", "image_id": "image_007", "question": "How many blue objects are present in the image?", "capability": "object_counting", "ground_truth": 7, "status": "valid"}
+{"question_id": "image_007_q006", "image_id": "image_007", "question": "How many green objects are present in the image?", "capability": "object_counting", "ground_truth": 4, "status": "valid"}
+{"question_id": "image_007_q007", "image_id": "image_007", "question": "How many yellow objects are present in the image?", "capability": "object_counting", "ground_truth": 2, "status": "valid"}
+{"question_id": "image_007_q008", "image_id": "image_007", "question": "How many pink objects are present in the image?", "capability": "object_counting", "ground_truth": 2, "status": "valid"}
+{"question_id": "image_007_q009", "image_id": "image_007", "question": "What shape is the largest object?", "capability": "shape_recognition", "ground_truth": "triangle", "status": "valid"}
+{"question_id": "image_007_q010", "image_id": "image_007", "question": "What color is the largest object?", "capability": "color_recognition", "ground_truth": "blue", "status": "valid"}
+{"question_id": "image_007_q011", "image_id": "image_007", "question": "What color is the topmost object?", "capability": "attribute_binding", "ground_truth": "green", "status": "valid"}
+{"question_id": "image_007_q012", "image_id": "image_007", "question": "What shape is the object closest to the top-left corner?", "capability": "attribute_binding", "ground_truth": "square", "status": "valid"}
+{"question_id": "image_007_q013", "image_id": "image_007", "question": "Is the leftmost object above the rightmost object?", "capability": "spatial_reasoning", "ground_truth": true, "status": "valid"}
+{"question_id": "image_008_q001", "image_id": "image_008", "question": "How many circles are present in the image?", "capability": "object_counting", "ground_truth": 9, "status": "valid"}
+{"question_id": "image_008_q002", "image_id": "image_008", "question": "How many squares are present in the image?", "capability": "object_counting", "ground_truth": 4, "status": "valid"}
+{"question_id": "image_008_q003", "image_id": "image_008", "question": "How many triangles are present in the image?", "capability": "object_counting", "ground_truth": 7, "status": "valid"}
+{"question_id": "image_008_q004", "image_id": "image_008", "question": "How many red objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_008_q005", "image_id": "image_008", "question": "How many blue objects are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_008_q006", "image_id": "image_008", "question": "How many green objects are present in the image?", "capability": "object_counting", "ground_truth": 8, "status": "valid"}
+{"question_id": "image_008_q007", "image_id": "image_008", "question": "How many yellow objects are present in the image?", "capability": "object_counting", "ground_truth": 2, "status": "valid"}
+{"question_id": "image_008_q008", "image_id": "image_008", "question": "How many pink objects are present in the image?", "capability": "object_counting", "ground_truth": 2, "status": "valid"}
+{"question_id": "image_008_q009", "image_id": "image_008", "question": "What shape is the largest object?", "capability": "shape_recognition", "ground_truth": "triangle", "status": "valid"}
+{"question_id": "image_008_q010", "image_id": "image_008", "question": "What color is the largest object?", "capability": "color_recognition", "ground_truth": "red", "status": "valid"}
+{"question_id": "image_008_q011", "image_id": "image_008", "question": "What color is the topmost object?", "capability": "attribute_binding", "ground_truth": "green", "status": "valid"}
+{"question_id": "image_008_q012", "image_id": "image_008", "question": "What shape is the object closest to the top-left corner?", "capability": "attribute_binding", "ground_truth": "triangle", "status": "valid"}
+{"question_id": "image_008_q013", "image_id": "image_008", "question": "Is the leftmost object above the rightmost object?", "capability": "spatial_reasoning", "ground_truth": true, "status": "valid"}
+{"question_id": "image_009_q001", "image_id": "image_009", "question": "How many circles are present in the image?", "capability": "object_counting", "ground_truth": 11, "status": "valid"}
+{"question_id": "image_009_q002", "image_id": "image_009", "question": "How many squares are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_009_q003", "image_id": "image_009", "question": "How many triangles are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_009_q004", "image_id": "image_009", "question": "How many red objects are present in the image?", "capability": "object_counting", "ground_truth": 2, "status": "valid"}
+{"question_id": "image_009_q005", "image_id": "image_009", "question": "How many blue objects are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_009_q006", "image_id": "image_009", "question": "How many green objects are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_009_q007", "image_id": "image_009", "question": "How many yellow objects are present in the image?", "capability": "object_counting", "ground_truth": 1, "status": "valid"}
+{"question_id": "image_009_q008", "image_id": "image_009", "question": "How many pink objects are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_009_q009", "image_id": "image_009", "question": "What shape is the largest object?", "capability": "shape_recognition", "ground_truth": "circle", "status": "valid"}
+{"question_id": "image_009_q010", "image_id": "image_009", "question": "What color is the largest object?", "capability": "color_recognition", "ground_truth": "blue", "status": "valid"}
+{"question_id": "image_009_q011", "image_id": "image_009", "question": "What color is the topmost object?", "capability": "attribute_binding", "ground_truth": "blue", "status": "valid"}
+{"question_id": "image_009_q012", "image_id": "image_009", "question": "What shape is the object closest to the top-left corner?", "capability": "attribute_binding", "ground_truth": "circle", "status": "valid"}
+{"question_id": "image_009_q013", "image_id": "image_009", "question": "Is the leftmost object above the rightmost object?", "capability": "spatial_reasoning", "ground_truth": false, "status": "valid"}
+{"question_id": "image_010_q001", "image_id": "image_010", "question": "How many circles are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_010_q002", "image_id": "image_010", "question": "How many squares are present in the image?", "capability": "object_counting", "ground_truth": 7, "status": "valid"}
+{"question_id": "image_010_q003", "image_id": "image_010", "question": "How many triangles are present in the image?", "capability": "object_counting", "ground_truth": 8, "status": "valid"}
+{"question_id": "image_010_q004", "image_id": "image_010", "question": "How many red objects are present in the image?", "capability": "object_counting", "ground_truth": 6, "status": "valid"}
+{"question_id": "image_010_q005", "image_id": "image_010", "question": "How many blue objects are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_010_q006", "image_id": "image_010", "question": "How many green objects are present in the image?", "capability": "object_counting", "ground_truth": 1, "status": "valid"}
+{"question_id": "image_010_q007", "image_id": "image_010", "question": "How many yellow objects are present in the image?", "capability": "object_counting", "ground_truth": 3, "status": "valid"}
+{"question_id": "image_010_q008", "image_id": "image_010", "question": "How many pink objects are present in the image?", "capability": "object_counting", "ground_truth": 5, "status": "valid"}
+{"question_id": "image_010_q009", "image_id": "image_010", "question": "What shape is the largest object?", "capability": "shape_recognition", "ground_truth": null, "status": "ambiguous"}
+{"question_id": "image_010_q010", "image_id": "image_010", "question": "What color is the largest object?", "capability": "color_recognition", "ground_truth": null, "status": "ambiguous"}
+{"question_id": "image_010_q011", "image_id": "image_010", "question": "What color is the topmost object?", "capability": "attribute_binding", "ground_truth": "yellow", "status": "valid"}
+{"question_id": "image_010_q012", "image_id": "image_010", "question": "What shape is the object closest to the top-left corner?", "capability": "attribute_binding", "ground_truth": "square", "status": "valid"}
+{"question_id": "image_010_q013", "image_id": "image_010", "question": "Is the leftmost object above the rightmost object?", "capability": "spatial_reasoning", "ground_truth": false, "status": "valid"}

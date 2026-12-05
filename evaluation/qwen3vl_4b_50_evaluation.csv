@@ -1,0 +1,51 @@
+question_id,question,ground_truth,prediction,result
+image_001_q001,How many circles are present in the image?,7,5,Incorrect
+image_001_q002,How many squares are present in the image?,4,4,Correct
+image_001_q003,How many triangles are present in the image?,9,9,Correct
+image_001_q004,How many red objects are present in the image?,6,6,Correct
+image_001_q005,How many blue objects are present in the image?,4,,Incorrect
+image_001_q006,How many green objects are present in the image?,2,2,Correct
+image_001_q007,How many yellow objects are present in the image?,7,7,Correct
+image_001_q008,How many pink objects are present in the image?,1,1,Correct
+image_001_q011,What color is the topmost object?,red,red,Correct
+image_001_q012,What shape is the object closest to the top-left corner?,triangle,Triangle,Correct
+image_001_q013,Is the leftmost object above the rightmost object?,False,No,Incorrect
+image_002_q001,How many circles are present in the image?,6,6,Correct
+image_002_q002,How many squares are present in the image?,6,6,Correct
+image_002_q003,How many triangles are present in the image?,8,,Incorrect
+image_002_q004,How many red objects are present in the image?,6,6,Correct
+image_002_q005,How many blue objects are present in the image?,4,4,Correct
+image_002_q006,How many green objects are present in the image?,2,2,Correct
+image_002_q007,How many yellow objects are present in the image?,3,3,Correct
+image_002_q008,How many pink objects are present in the image?,5,,Incorrect
+image_002_q009,What shape is the largest object?,circle,,Incorrect
+image_002_q010,What color is the largest object?,red,red,Correct
+image_002_q011,What color is the topmost object?,red,red,Correct
+image_002_q012,What shape is the object closest to the top-left corner?,circle,Circle,Correct
+image_002_q013,Is the leftmost object above the rightmost object?,True,Yes,Incorrect
+image_003_q001,How many circles are present in the image?,8,,Incorrect
+image_003_q002,How many squares are present in the image?,4,4,Correct
+image_003_q003,How many triangles are present in the image?,8,8,Correct
+image_003_q004,How many red objects are present in the image?,3,3,Correct
+image_003_q005,How many blue objects are present in the image?,3,3,Correct
+image_003_q006,How many green objects are present in the image?,8,,Incorrect
+image_003_q007,How many yellow objects are present in the image?,3,3,Correct
+image_003_q008,How many pink objects are present in the image?,3,3,Correct
+image_003_q009,What shape is the largest object?,circle,Triangle,Incorrect
+image_003_q010,What color is the largest object?,blue,yellow,Incorrect
+image_003_q011,What color is the topmost object?,green,green,Correct
+image_003_q012,What shape is the object closest to the top-left corner?,square,square,Correct
+image_004_q001,How many circles are present in the image?,9,,Incorrect
+image_004_q002,How many squares are present in the image?,4,4,Correct
+image_004_q003,How many triangles are present in the image?,7,,Incorrect
+image_004_q004,How many red objects are present in the image?,4,4,Correct
+image_004_q005,How many blue objects are present in the image?,3,3,Correct
+image_004_q006,How many green objects are present in the image?,3,,Incorrect
+image_004_q007,How many yellow objects are present in the image?,5,,Incorrect
+image_004_q008,How many pink objects are present in the image?,5,5,Correct
+image_004_q009,What shape is the largest object?,circle,circle,Correct
+image_004_q010,What color is the largest object?,pink,yellow,Incorrect
+image_004_q011,What color is the topmost object?,red,yellow,Incorrect
+image_004_q012,What shape is the object closest to the top-left corner?,circle,Circle,Correct
+image_004_q013,Is the leftmost object above the rightmost object?,False,No,Incorrect
+image_005_q001,How many circles are present in the image?,5,5,Correct
